@@ -320,12 +320,8 @@ body.menu-aperto { overflow: hidden; }
 .links .ico {
   width: 26px;
   height: 26px;
-  color: var(--grigio);
-  transition: color 0.2s;
+  display: block;
 }
-
-.links a:hover .ico,
-.links a:focus-visible .ico { color: var(--rosso); }
 
 .links .t {
   display: block;
@@ -520,6 +516,13 @@ body.menu-aperto { overflow: hidden; }
   font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
+}
+
+.socials .ico-s {
+  width: 18px;
+  height: 18px;
+  display: block;
+  flex: none;
 }
 
 .socials .freccia { color: var(--grigio); }
