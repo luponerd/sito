@@ -10,6 +10,6 @@ non c'è documentazione, non c'è materiale grezzo.
 python3 strumenti/pubblica.py --browser
 ```
 
-Sito: https://luponerd.github.io/sito/
+Sito: https://lupinegvi.it/
 
 Il nome del gruppo si scrive **Lupi Negvi**, sempre con la V.
