@@ -52,20 +52,13 @@ body.home {
 .logo-home {
   display: block;
   line-height: 0;
-  outline-offset: 18px;
   -webkit-tap-highlight-color: transparent;
 }
 
 .logo-home img {
-  width: min(88vmin, 860px);
+  width: min(72vmin, 860px);
   height: auto;
   display: block;
-  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.logo-home:hover img,
-.logo-home:focus-visible img {
-  transform: scale(1.025);
 }
 
 /* ---------- Testata ---------- */
@@ -212,36 +205,46 @@ body.home .brand { display: none; }
 
 body.menu-aperto { overflow: hidden; }
 
-/* indizio per entrare, solo in home */
+/* indice delle sezioni, solo in home */
 
-.entra {
+.sezioni {
   position: fixed;
-  left: 50%;
-  bottom: 30px;
-  transform: translateX(-50%);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+  left: 0;
+  right: 0;
+  bottom: 0;
   z-index: 40;
-  padding: 10px 14px;
-  text-decoration: none;
-  color: var(--grigio);
-  font-size: 11px;
-  letter-spacing: 0.26em;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: clamp(10px, 3vw, 36px);
+  padding: 22px 16px calc(18px + env(safe-area-inset-bottom));
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.92) 40%, rgba(0, 0, 0, 0));
+  text-align: center;
+}
+
+.sezioni a {
+  font-family: "Anton", Impact, sans-serif;
+  font-weight: 400;
+  font-size: clamp(18px, 8vw, 46px);
+  line-height: 1;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
+  text-decoration: none;
+  color: var(--testo);
+  white-space: nowrap;
   transition: color 0.2s;
 }
 
-.entra:hover { color: var(--rosso); }
+.sezioni a:hover,
+.sezioni a:focus-visible { color: var(--rosso); }
 
-.entra .freccia {
-  display: inline-block;
-  animation: scendi 1.9s ease-in-out infinite;
-}
+/* pallino di separazione fra le sezioni */
 
-@keyframes scendi {
-  0%, 100% { transform: translateY(0); opacity: 0.55; }
-  50% { transform: translateY(5px); opacity: 1; }
+.sezioni a + a::before {
+  content: "·";
+  margin-right: 0.3em;
+  color: var(--rosso);
 }
 
 /* ---------- Pagine ---------- */
@@ -617,6 +620,5 @@ body.menu-aperto { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .logo-home img, .plus, .card, .menu-btn span { transition: none; }
-  .entra .freccia { animation: none; }
+  .plus, .card, .menu-btn span { transition: none; }
 }
