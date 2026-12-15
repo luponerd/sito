@@ -1000,6 +1000,12 @@ html:not(.js) body:has(.figura:target) {
   height: 24px;
 }
 
+.pannello .pannello-link-icone img.icona-larga {
+  width: auto;
+  max-width: 60px;
+  border-radius: 4px;
+}
+
 .figura-piede {
   display: flex;
   align-items: center;
