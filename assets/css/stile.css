@@ -909,6 +909,10 @@ html:not(.js) body:has(.figura:target) {
 }
 
 .pannello h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   margin: 0 0 10px;
   font-family: "Anton", Impact, sans-serif;
   font-weight: 400;
@@ -916,6 +920,19 @@ html:not(.js) body:has(.figura:target) {
   line-height: 1.05;
   letter-spacing: 0.01em;
   text-transform: uppercase;
+}
+
+.pannello-titolo-icone {
+  display: flex;
+  align-items: center;
+  gap: 0.34em;
+  flex: none;
+}
+
+.pannello-titolo-icone img {
+  display: block;
+  width: 1.05em;
+  height: 1.05em;
 }
 
 .pannello p {
