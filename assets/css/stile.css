@@ -941,6 +941,65 @@ html:not(.js) body:has(.figura:target) {
   border-radius: 8px;
 }
 
+.pannello .immagine-pannello {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 14px 0 0;
+  border-radius: 8px;
+}
+
+.pannello .immagine-pannello + p,
+.pannello p + .immagine-pannello {
+  margin-top: 14px;
+}
+
+.pannello a.pannello-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 10px 14px;
+  border: 1px solid var(--bordo);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--testo);
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.pannello a.pannello-link + .pannello-link {
+  margin-top: 8px;
+}
+
+.pannello a.pannello-link:hover,
+.pannello a.pannello-link:focus-visible {
+  border-color: var(--rosso);
+  background: rgba(254, 43, 39, 0.1);
+}
+
+.pannello .pannello-link-icone {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 4px;
+}
+
+.pannello .pannello-link-testo {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.pannello .pannello-link-icone img {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
 .figura-piede {
   display: flex;
   align-items: center;
