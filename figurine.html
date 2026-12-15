@@ -114,20 +114,136 @@
   </ul>
 </main>
 
+<dialog class="figura figura-visore" id="figura-visore" aria-labelledby="figura-titolo">
+  <div class="figura-barra">
+    <h2 class="sr-only" id="figura-titolo"></h2>
+    <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
+  </div>
+  <div class="figura-scena">
+    <div class="figura-righe"></div>
+  </div>
+  <div class="figura-piede">
+    <div class="figura-frecce figura-frecce-verticali" role="group" aria-label="Cambia personaggio">
+      <button type="button" class="figura-freccia" data-azione="personaggio-precedente" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="figura-freccia" data-azione="personaggio-successivo" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <div class="punti" role="group" aria-label="Slide della figurina"></div>
+    <div class="figura-frecce figura-frecce-orizzontali" role="group" aria-label="Cambia foto">
+      <button type="button" class="figura-freccia" data-azione="slide-precedente" aria-label="Slide precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="figura-freccia" data-azione="slide-successiva" aria-label="Slide successiva"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</dialog>
+
+<template class="figura-modello" data-id="san-fabio" data-nome="SAN FABIO">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/san-fabio-1080.webp" srcset="assets/img/figurine/san-fabio-560.webp 560w, assets/img/figurine/san-fabio-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di SAN FABIO" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="giuglia" data-nome="GIUGLIA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/giuglia-1080.webp" srcset="assets/img/figurine/giuglia-560.webp 560w, assets/img/figurine/giuglia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di GIUGLIA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="manuel-roccia-battaglia" data-nome="MANUEL ROCCIA BATTAGLIA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/manuel-roccia-battaglia-1080.webp" srcset="assets/img/figurine/manuel-roccia-battaglia-560.webp 560w, assets/img/figurine/manuel-roccia-battaglia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MANUEL ROCCIA BATTAGLIA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="mayoppa" data-nome="MAYOPPA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/mayoppa-1080.webp" srcset="assets/img/figurine/mayoppa-560.webp 560w, assets/img/figurine/mayoppa-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MAYOPPA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="koala" data-nome="KOALA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/koala-1080.webp" srcset="assets/img/figurine/koala-560.webp 560w, assets/img/figurine/koala-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di KOALA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="hashii" data-nome="HASHII">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/hashii-1080.webp" srcset="assets/img/figurine/hashii-560.webp 560w, assets/img/figurine/hashii-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di HASHII" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="deaminkia" data-nome="DEAMINKIA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/deaminkia-1080.webp" srcset="assets/img/figurine/deaminkia-560.webp 560w, assets/img/figurine/deaminkia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di DEAMINKIA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="lupo-nerd" data-nome="LUPO NERD">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/lupo-nerd-1080.webp" srcset="assets/img/figurine/lupo-nerd-560.webp 560w, assets/img/figurine/lupo-nerd-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di LUPO NERD" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="colibri" data-nome="COLIBRÌ">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/colibri-1080.webp" srcset="assets/img/figurine/colibri-560.webp 560w, assets/img/figurine/colibri-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di COLIBRÌ" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="carciofa" data-nome="CARCIOFA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/carciofa-1080.webp" srcset="assets/img/figurine/carciofa-560.webp 560w, assets/img/figurine/carciofa-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di CARCIOFA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="mucca" data-nome="MUCCA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/mucca-1080.webp" srcset="assets/img/figurine/mucca-560.webp 560w, assets/img/figurine/mucca-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MUCCA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="spinacia" data-nome="SPINACIA">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/spinacia-1080.webp" srcset="assets/img/figurine/spinacia-560.webp 560w, assets/img/figurine/spinacia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di SPINACIA" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+<template class="figura-modello" data-id="micetto" data-nome="MICETTO">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/micetto-1080.webp" srcset="assets/img/figurine/micetto-560.webp 560w, assets/img/figurine/micetto-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MICETTO" loading="lazy" decoding="async" draggable="false">
+          </div>
+        </div>
+</template>
+
+<noscript>
   <dialog class="figura" id="san-fabio" aria-labelledby="san-fabio-titolo">
     <div class="figura-barra">
       <h2 class="sr-only" id="san-fabio-titolo">SAN FABIO</h2>
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/san-fabio-1080.webp" srcset="assets/img/figurine/san-fabio-560.webp 560w, assets/img/figurine/san-fabio-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di SAN FABIO" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/san-fabio-1080.webp" srcset="assets/img/figurine/san-fabio-560.webp 560w, assets/img/figurine/san-fabio-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di SAN FABIO" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#micetto" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <span class="figura-freccia figura-indietro disabilitata" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#giuglia" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#giuglia" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="giuglia" aria-labelledby="giuglia-titolo">
@@ -136,14 +252,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/giuglia-1080.webp" srcset="assets/img/figurine/giuglia-560.webp 560w, assets/img/figurine/giuglia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di GIUGLIA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/giuglia-1080.webp" srcset="assets/img/figurine/giuglia-560.webp 560w, assets/img/figurine/giuglia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di GIUGLIA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#san-fabio" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#san-fabio" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#manuel-roccia-battaglia" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#manuel-roccia-battaglia" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="manuel-roccia-battaglia" aria-labelledby="manuel-roccia-battaglia-titolo">
@@ -152,14 +270,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/manuel-roccia-battaglia-1080.webp" srcset="assets/img/figurine/manuel-roccia-battaglia-560.webp 560w, assets/img/figurine/manuel-roccia-battaglia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MANUEL ROCCIA BATTAGLIA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/manuel-roccia-battaglia-1080.webp" srcset="assets/img/figurine/manuel-roccia-battaglia-560.webp 560w, assets/img/figurine/manuel-roccia-battaglia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MANUEL ROCCIA BATTAGLIA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#giuglia" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#giuglia" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#mayoppa" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#mayoppa" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="mayoppa" aria-labelledby="mayoppa-titolo">
@@ -168,14 +288,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/mayoppa-1080.webp" srcset="assets/img/figurine/mayoppa-560.webp 560w, assets/img/figurine/mayoppa-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MAYOPPA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/mayoppa-1080.webp" srcset="assets/img/figurine/mayoppa-560.webp 560w, assets/img/figurine/mayoppa-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MAYOPPA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#manuel-roccia-battaglia" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#manuel-roccia-battaglia" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#koala" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#koala" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="koala" aria-labelledby="koala-titolo">
@@ -184,14 +306,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/koala-1080.webp" srcset="assets/img/figurine/koala-560.webp 560w, assets/img/figurine/koala-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di KOALA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/koala-1080.webp" srcset="assets/img/figurine/koala-560.webp 560w, assets/img/figurine/koala-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di KOALA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#mayoppa" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#mayoppa" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#hashii" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#hashii" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="hashii" aria-labelledby="hashii-titolo">
@@ -200,14 +324,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/hashii-1080.webp" srcset="assets/img/figurine/hashii-560.webp 560w, assets/img/figurine/hashii-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di HASHII" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/hashii-1080.webp" srcset="assets/img/figurine/hashii-560.webp 560w, assets/img/figurine/hashii-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di HASHII" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#koala" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#koala" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#deaminkia" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#deaminkia" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="deaminkia" aria-labelledby="deaminkia-titolo">
@@ -216,14 +342,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/deaminkia-1080.webp" srcset="assets/img/figurine/deaminkia-560.webp 560w, assets/img/figurine/deaminkia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di DEAMINKIA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/deaminkia-1080.webp" srcset="assets/img/figurine/deaminkia-560.webp 560w, assets/img/figurine/deaminkia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di DEAMINKIA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#hashii" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#hashii" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#lupo-nerd" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#lupo-nerd" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="lupo-nerd" aria-labelledby="lupo-nerd-titolo">
@@ -232,14 +360,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/lupo-nerd-1080.webp" srcset="assets/img/figurine/lupo-nerd-560.webp 560w, assets/img/figurine/lupo-nerd-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di LUPO NERD" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/lupo-nerd-1080.webp" srcset="assets/img/figurine/lupo-nerd-560.webp 560w, assets/img/figurine/lupo-nerd-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di LUPO NERD" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#deaminkia" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#deaminkia" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#colibri" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#colibri" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="colibri" aria-labelledby="colibri-titolo">
@@ -248,14 +378,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/colibri-1080.webp" srcset="assets/img/figurine/colibri-560.webp 560w, assets/img/figurine/colibri-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di COLIBRÌ" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/colibri-1080.webp" srcset="assets/img/figurine/colibri-560.webp 560w, assets/img/figurine/colibri-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di COLIBRÌ" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#lupo-nerd" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#lupo-nerd" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#carciofa" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#carciofa" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="carciofa" aria-labelledby="carciofa-titolo">
@@ -264,14 +396,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/carciofa-1080.webp" srcset="assets/img/figurine/carciofa-560.webp 560w, assets/img/figurine/carciofa-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di CARCIOFA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/carciofa-1080.webp" srcset="assets/img/figurine/carciofa-560.webp 560w, assets/img/figurine/carciofa-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di CARCIOFA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#colibri" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#colibri" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#mucca" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#mucca" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="mucca" aria-labelledby="mucca-titolo">
@@ -280,14 +414,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/mucca-1080.webp" srcset="assets/img/figurine/mucca-560.webp 560w, assets/img/figurine/mucca-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MUCCA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/mucca-1080.webp" srcset="assets/img/figurine/mucca-560.webp 560w, assets/img/figurine/mucca-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MUCCA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#carciofa" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#carciofa" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#spinacia" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#spinacia" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="spinacia" aria-labelledby="spinacia-titolo">
@@ -296,14 +432,16 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/spinacia-1080.webp" srcset="assets/img/figurine/spinacia-560.webp 560w, assets/img/figurine/spinacia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di SPINACIA" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/spinacia-1080.webp" srcset="assets/img/figurine/spinacia-560.webp 560w, assets/img/figurine/spinacia-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di SPINACIA" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#mucca" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#mucca" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#micetto" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <a class="figura-freccia figura-avanti" href="#micetto" aria-label="Personaggio successivo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
   </dialog>
   <dialog class="figura" id="micetto" aria-labelledby="micetto-titolo">
@@ -312,16 +450,19 @@
       <a class="figura-chiudi" href="#" aria-label="Chiudi">×</a>
     </div>
     <div class="figura-pista">
-        <div class="slide">
-          <img src="assets/img/figurine/micetto-1080.webp" srcset="assets/img/figurine/micetto-560.webp 560w, assets/img/figurine/micetto-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MICETTO" loading="lazy" decoding="async">
+        <div class="slide slide-foto">
+          <div class="slide-contenuto">
+            <img src="assets/img/figurine/micetto-1080.webp" srcset="assets/img/figurine/micetto-560.webp 560w, assets/img/figurine/micetto-1080.webp 1080w" sizes="(min-width: 900px) 900px, 100vw" width="1080" height="1440" alt="Figurina di MICETTO" loading="lazy" decoding="async" draggable="false">
+          </div>
         </div>
     </div>
     <div class="figura-piede">
-      <a class="figura-freccia figura-indietro" href="#spinacia" aria-label="Figurina precedente"><span aria-hidden="true">‹</span></a>
+      <a class="figura-freccia figura-indietro" href="#spinacia" aria-label="Personaggio precedente"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <div class="punti" aria-hidden="true"></div>
-      <a class="figura-freccia figura-avanti" href="#san-fabio" aria-label="Figurina successiva"><span aria-hidden="true">›</span></a>
+      <span class="figura-freccia figura-avanti disabilitata" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
     </div>
   </dialog>
+</noscript>
 
 <footer class="foot">
   <span>LUPI NEGVI — bozza</span>
